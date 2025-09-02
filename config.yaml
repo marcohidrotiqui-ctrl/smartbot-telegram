@@ -1,0 +1,13 @@
+brand: "Saltikas"
+address: "Av. Circunvalación esq. Sumaj Llajta (Tiquipaya)"
+hours: "Todos los días 7:30-12:30"
+messages:
+  welcome: "👋 ¡Bienvenido a Saltikas! Escribe 'MENÚ' o 'PEDIR' para comenzar."
+  menu_header: "Aquí tienes nuestro menú 😋"
+  ask_flavor: "¿Qué sabor deseas? (pollo/carne/fricasé)"
+  ask_qty: "¿Cuántas unidades?"
+  ask_mode: "¿Deseas recoger en tienda 🛍️ o pedir delivery 🚗?"
+  ask_address: "Por favor envíame la dirección y un teléfono de referencia."
+  confirm: "Perfecto. Tu pedido es: {resumen}. Total: Bs. {total}. ¿Confirmas? (sí/no)"
+  confirmed: "✅ Pedido confirmado. Gracias por elegir Saltikas 🥟🔥"
+
